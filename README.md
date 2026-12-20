@@ -42,10 +42,10 @@ Evidence-first: what I've shipped and what it does.
 <tr valign="top">
 <td width="50%">
 
-### 🧪 QuantHealth Agent Evaluation
-**[github.com/JaceHo/quanthealth-agent](https://github.com/JaceHo/quanthealth-agent)**
+### 🧪 MetriVital Agent Evaluation
+**[github.com/JaceHo/metrivital-agent](https://github.com/JaceHo/metrivital-agent)**
 
-Reproducible health agent kernel — multi-tool orchestration, RAG citations, trace replay, and a frozen 50-case golden set. Fixes agent demos that stop at "called the tool" without answering whether success rates regress after changes.
+Reproducible health agent kernel — 21 registered tools, RAG citations, replayable traces, and a frozen 50-case golden set with task_success / citation_ok / tool_ok = 1.0. Fixes agent demos that stop at "called the tool" without answering whether success rates regress after changes.
 
 <!-- keywords: agent evaluation, RAG, citations, trace, regression testing -->
 
